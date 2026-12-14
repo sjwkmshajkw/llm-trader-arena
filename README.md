@@ -56,7 +56,7 @@ export LLM_MODEL=your-model-name
 python3 -m arena.driver --config examples/personas/momentum.json
 ```
 
-The bundled `sample_data/` is synthetic (three symbols, two days) so
+The bundled `sample_data/` is synthetic (five symbols, two days) so
 everything runs out of the box. For a real exam, bring your own
 5-minute bar files -- see [sample_data/README.md](sample_data/README.md).
 
@@ -225,10 +225,20 @@ arena/
 examples/
   personas/      momentum / mean-reversion / trend starter personas + configs
   keys.env.example
-sample_data/     synthetic 3-symbol dataset + format documentation
+sample_data/     synthetic 5-symbol dataset + format documentation
 tests/
   qa_arena.py    63-check QA suite against the sample data
+docs/
+  ARCHITECTURE.md            module map, data flow, checkpoint format
+  DECISION_CONTRACT.md       the LLM decision JSON contract in full
+  BLIND_EXAM_METHODOLOGY.md  how to run a fair blind exam
+  RISK_MODEL.md              sizing formula, fill model, risk enforcement
 ```
+
+Start with [examples/demo_run.md](examples/demo_run.md) for a recorded
+end-to-end run on the synthetic sample data, then the
+[blind-exam methodology](docs/BLIND_EXAM_METHODOLOGY.md) for designing
+your own evaluation.
 
 ## Roadmap
 
