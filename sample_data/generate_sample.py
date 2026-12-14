@@ -12,7 +12,7 @@ America/New_York (pre-market, regular hours, after-hours) for two
 trading days: 2024-01-02 and 2024-01-03. Prices are deterministic
 synthetic paths (trend + sine wave) -- they are NOT real market data
 and must not be used to draw any conclusion about real securities.
-QQQ/ALPHA/BETA are just labels; QQQ is the default benchmark symbol
+QQQ/ALPHA/BETA/GAMMA/DELTA are just labels; QQQ is the default benchmark symbol
 whose bar grid drives the simulator clock.
 
 Regenerate with:  python3 sample_data/generate_sample.py
@@ -33,6 +33,8 @@ SYMBOLS = {
     "QQQ":   (400.0, 0.020, 0.60, 48, 900000, "Benchmark index ETF (synthetic)", "etf"),
     "ALPHA": (40.0,  0.008, 0.18, 36, 250000, "Alpha Corp (synthetic)", "stock"),
     "BETA":  (25.0, -0.004, 0.22, 30, 180000, "Beta Inc (synthetic)", "stock"),
+    "GAMMA": (60.0,  0.012, 0.30, 42, 320000, "Gamma Systems (synthetic)", "stock"),
+    "DELTA": (15.0, -0.002, 0.12, 24, 140000, "Delta Labs (synthetic)", "stock"),
 }
 DAYS = ["2024-01-02", "2024-01-03"]
 
